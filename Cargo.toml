@@ -1,0 +1,28 @@
+[package]
+name = "scratch-test-pseudocode"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+either = "1.15.0"
+itertools = "0.14.0"
+thiserror = "2.0.18"
+
+[dependencies.svalue]
+git = "https://github.com/Marcel-Scherzinger/scratch-test-value"
+package = "scratch-test-value"
+default-features = false
+
+[dependencies.smodel]
+git = "https://github.com/Marcel-Scherzinger/scratch-test-model"
+package = "scratch-test-model"
+default-features = false
+
+
+[dev-dependencies.smodel]
+git = "https://github.com/Marcel-Scherzinger/scratch-test-model"
+package = "scratch-test-model"
+features = ["sb3"]
+
+[dev-dependencies]
+walkdir = "2"
